@@ -15,6 +15,20 @@ As funcionalidades que o software ideal teria seriam:
 - [ ] Gestão do fluxo das **turmas** ao graduarem
 - [ ] Gestão e cadastramento de **alunos**, **colaboradores**, **administração**
 - [ ] Geração de comprovantes de matrícula
+- [ ] Avisos/notificações globais gerais
+- [ ] Avisos/notificações sobre ciclos para alunos do ciclo
+- [ ] Avisos/notificações sobre palestras
+- [ ] Avisos/notificações sobre seminários
+- [ ] Avisos/notificações sobre cursos
+- [ ] Avisos/notificações sobre iminência de reprovação por falta
+- [ ] Avisos/notificações sobre falta cometida
+- [ ] Chat entre aluno e staff da Nosso Lar
+
+***
+## Features a definir
+
+- [ ] Portfolio da cantina (?? Definir)
+- [ ] Contribuição para a casa
  
 
 
