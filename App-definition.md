@@ -19,4 +19,7 @@ As funcionalidades que o software ideal teria seriam:
 
 
 **Cada item só será colocado como - [x] quando validado com o cliente**
-Validado com o cliente em:
+
+***
+
+### Validado com o cliente em:
