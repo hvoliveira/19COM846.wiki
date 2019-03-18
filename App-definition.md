@@ -16,3 +16,7 @@ As funcionalidades que o software ideal teria seriam:
 - [ ] Gestão e cadastramento de **alunos**, **colaboradores**, **administração**
 - [ ] Geração de comprovantes de matrícula
  
+
+
+**Cada item só será colocado como - [x] quando validado com o cliente**
+Validado com o cliente em:
