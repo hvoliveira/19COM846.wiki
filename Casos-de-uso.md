@@ -6,7 +6,7 @@
 
 ### Pré-condição:
 
-* O administrador deve ter feito “log-in” e obtido autorização do sistema
+* O usuário deve ter feito “log-in” e obtido autorização do sistema
 
 ### Fluxo de eventos primário:
 
@@ -34,7 +34,7 @@
 
 ### Pré-condição:
 
-* O administrador deve ter feito “log-in” e obtido autorização do sistema
+* O usuário deve ter feito “log-in” e obtido autorização do sistema
 
 ### Fluxo de eventos primário:
 
@@ -62,7 +62,7 @@
 
 ### Pré-condição:
 
-* O colaborador/administrador deve ter feito “log-in” e obtido autorização do sistema
+* O usuário deve ter feito “log-in” e obtido autorização do sistema
 
 ### Fluxo de eventos primário:
 
@@ -96,7 +96,7 @@
 
 ### Pré-condição:
 
-* O administrador deve ter feito “log-in” e obtido autorização do sistema
+* O usuário deve ter feito “log-in” e obtido autorização do sistema
 
 ### Fluxo de eventos primário:
 
@@ -114,7 +114,7 @@
 
 
 
-## 4. Acessar relatório de presença de uma turma
+## 5. Acessar relatório de presença de uma turma
 
 ### Ator:
 
@@ -122,7 +122,7 @@
 
 ### Pré-condição:
 
-* O administrador/colaborador deve ter feito “log-in” e obtido autorização do sistema
+* O usuário deve ter feito “log-in” e obtido autorização do sistema
 
 ### Fluxo de eventos primário:
 
@@ -152,7 +152,7 @@
 
 ### Pré-condição:
 
-* O colaborador deve ter feito “log-in” e obtido autorização do sistema
+* O usuário deve ter feito “log-in” e obtido autorização do sistema
 
 ### Fluxo de eventos primário:
 
@@ -178,7 +178,7 @@
 
 ### Pré-condição:
 
-* O colaborador deve ter feito “log-in” e obtido autorização do sistema
+* O usuário deve ter feito “log-in” e obtido autorização do sistema
 * Uma chamada deve ter sido feita no mesmo dia para a turma selecionada
 
 ### Fluxo de eventos primário:
@@ -194,5 +194,51 @@
 ### Fluxo de eventos secundário:
 
 * A qualquer momento, o usuário pode encerrar a chamada
+
+
+## 8. Cadastrar nota
+
+### Ator:
+
+* Administrador/Colaborador
+
+### Pré-condições
+
+* O usuário deve ter feito “log-in” e obtido autorização do sistema
+* O usuário deve ter selecionado a turma desejada
+
+### Fluxo de eventos primário:
+
+* O usuário seleciona a opção cadastrar nota
+* O sistema mostra a lista de alunos da turma
+* O usuário seleciona o aluno desejado e o sistema mostra um dialog com campo para digitar a nota
+* O usuário digita a nota e confirma
+* Repete-se o processo para todos os alunos da turma
+
+### Fluxo de eventos secundário:
+
+* Se o usuário não digitar uma nota, o sistema entenderá que o aluno não fez a prova
+* O sistema pedirá a confirmação de que o aluno não fez a prova
+
+
+## 9. Cadastro próprio
+
+### Ator:
+
+* Aluno
+
+### Pré-condições
+
+* Nenhuma
+
+### Fluxo de eventos primário
+
+* O usuário acessa o sistema e escolhe a opção de cadastrar-se
+* O usuário preenche o formulário de cadastro de aluno (nome, telefone, cep, e-mail e senha) e confirma o cadastro
+* O sistema exibe uma mensagem de sucesso e loga o usuário no sistema
+
+### Fluxo de eventos secundário
+
+* O cadastro não será permitido enquanto algum dos dados inseridos não seja válido (por formato ou repetição no sistema)
 
 ***
