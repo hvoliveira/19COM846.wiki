@@ -13,6 +13,7 @@
 11. [Editar perfil próprio](https://github.com/hvoliveira/19COM846/wiki/Casos-de-uso#12-editar-perfil-pr%C3%B3prio)
 12. [Editar perfil de aluno](https://github.com/hvoliveira/19COM846/wiki/Casos-de-uso#13-editar-perfil-de-aluno)
 13. [Editar perfil de colaborador](https://github.com/hvoliveira/19COM846/wiki/Casos-de-uso#14-editar-perfil-de-colaborador)
+15. [Diagrama de casos de uso](https://github.com/hvoliveira/19COM846/wiki/Casos-de-Uso#15-diagrama-de-casos-de-uso)
 
 ***
 
@@ -360,3 +361,11 @@
 ### Fluxo de eventos secundário
 
 * As atualizações não serão feitas enquanto algum dos dados inseridos for inválido (por formato ou repetição no sistema)
+
+
+***
+
+
+## 15. Diagrama de casos de uso
+
+![Diagrama de casos de uso](https://www.plantuml.com/plantuml/img/XPJ1JiCm38RlUGeVsQ4lC26qQO8JuWPth_NMY3IEx5H80vw71zWZxCL8sx5sAzrEJVn_TduxKHSQKM9TEMEYZOxWXLNv6MKP0cJmgWGhLD8aSu38iEOOkOB22kNHiZT6twqFA5Z1PzgKMF27zLlOe5Co5NlEI-6A84fDndmROp2FB31V5fNrLgEa59a3AhIHa-ngprsuMVs5L-nmpNtEO6zQ4Ew_iYmxYm_MHxKxoRGVo99bdpt0tGeBRFm8O5DfDgtdVSKh53R25JtMKk58VonikXG891lheA09CoFiFqzYjsLiw6LEgWaNSXWFUx7Sf0GX9N_uGJrbEDgq2K-uezHdYLMoEw6cDp2XzprwZhsSb3UhDJgxwwq7EUn3CZIapflhYUCLZy_9b6OZaRtMhgqpxBE3RbavKPDMXg-g7_Je3VsFNOpt6ZIOygqZks6VKJVwl6GdkpKByaNwKVm2)
