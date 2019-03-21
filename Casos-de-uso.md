@@ -1,4 +1,4 @@
-# Índice:
+# Índice
 1. [Cadastrar colaborador](https://github.com/hvoliveira/19COM846/wiki/Casos-de-uso#1-cadastrar-colaborador)
 2. [Cadastrar administrador](https://github.com/hvoliveira/19COM846/wiki/Casos-de-uso#2-cadastrar-administrador)
 3. [Cadastrar aluno](https://github.com/hvoliveira/19COM846/wiki/Casos-de-uso#3-cadastrar-aluno)
@@ -9,6 +9,7 @@
 8. [Cadastrar nota](https://github.com/hvoliveira/19COM846/wiki/Casos-de-uso#8-cadastrar-nota)
 9. [Cadastrar-se](https://github.com/hvoliveira/19COM846/wiki/Casos-de-uso#9-cadastrar-se)
 
+***
 
 ## 1. Cadastrar colaborador
 
