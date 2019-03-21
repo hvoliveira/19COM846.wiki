@@ -8,16 +8,11 @@
 7. [Fazer rechamada](https://github.com/hvoliveira/19COM846/wiki/Casos-de-uso#7-fazer-rechamada)
 8. [Cadastrar nota](https://github.com/hvoliveira/19COM846/wiki/Casos-de-uso#8-cadastrar-nota)
 9. [Cadastrar-se](https://github.com/hvoliveira/19COM846/wiki/Casos-de-uso#9-cadastrar-se)
-10. [Consultar presenças]
-(https://github.com/hvoliveira/19COM846/wiki/Casos-de-uso#10-consultar-presen%C3%A7as)
-11. [Visualizar perfil]
-(https://github.com/hvoliveira/19COM846/wiki/Casos-de-uso#11-visualizar-perfil)
-11. [Editar perfil]
-(https://github.com/hvoliveira/19COM846/wiki/Casos-de-uso#12-editar-perfil)
-12. [Editar perfil de aluno]
-(https://github.com/hvoliveira/19COM846/wiki/Casos-de-uso#13-editar-perfil-de-aluno)
-13. [Editar perfil de colaborador]
-(https://github.com/hvoliveira/19COM846/wiki/Casos-de-uso#14-editar-perfil-de-colaborador)
+10. [Consultar presenças](https://github.com/hvoliveira/19COM846/wiki/Casos-de-uso#10-consultar-presen%C3%A7as)
+11. [Visualizar perfil](https://github.com/hvoliveira/19COM846/wiki/Casos-de-uso#11-visualizar-perfil)
+11. [Editar perfil](https://github.com/hvoliveira/19COM846/wiki/Casos-de-uso#12-editar-perfil)
+12. [Editar perfil de aluno](https://github.com/hvoliveira/19COM846/wiki/Casos-de-uso#13-editar-perfil-de-aluno)
+13. [Editar perfil de colaborador](https://github.com/hvoliveira/19COM846/wiki/Casos-de-uso#14-editar-perfil-de-colaborador)
 
 ***
 
