@@ -1,13 +1,13 @@
 # Índice:
-[1. Cadastrar colaborador](https://github.com/hvoliveira/19COM846/wiki/Casos-de-uso#1-cadastrar-colaborador)
-[2. Cadastrar administrador](https://github.com/hvoliveira/19COM846/wiki/Casos-de-uso#2-cadastrar-administrador)
-[3. Cadastrar aluno](https://github.com/hvoliveira/19COM846/wiki/Casos-de-uso#3-cadastrar-aluno)
-[4. Cadastrar turma](https://github.com/hvoliveira/19COM846/wiki/Casos-de-uso#4-cadastrar-turma)
-[5. Acessar relatório de presença de uma turma](https://github.com/hvoliveira/19COM846/wiki/Casos-de-uso#5-acessar-relat%C3%B3rio-de-presen%C3%A7a-de-uma-turma)
-[6. Fazer chamada](https://github.com/hvoliveira/19COM846/wiki/Casos-de-uso#6-fazer-chamada)
-[7. Fazer rechamada](https://github.com/hvoliveira/19COM846/wiki/Casos-de-uso#7-fazer-rechamada)
-[8. Cadastrar nota](https://github.com/hvoliveira/19COM846/wiki/Casos-de-uso#8-cadastrar-nota)
-[9. Cadastrar-se](https://github.com/hvoliveira/19COM846/wiki/Casos-de-uso#9-cadastrar-se)
+1. [Cadastrar colaborador](https://github.com/hvoliveira/19COM846/wiki/Casos-de-uso#1-cadastrar-colaborador)
+2. [Cadastrar administrador](https://github.com/hvoliveira/19COM846/wiki/Casos-de-uso#2-cadastrar-administrador)
+3. [Cadastrar aluno](https://github.com/hvoliveira/19COM846/wiki/Casos-de-uso#3-cadastrar-aluno)
+4. [Cadastrar turma](https://github.com/hvoliveira/19COM846/wiki/Casos-de-uso#4-cadastrar-turma)
+5. [Acessar relatório de presença de uma turma](https://github.com/hvoliveira/19COM846/wiki/Casos-de-uso#5-acessar-relat%C3%B3rio-de-presen%C3%A7a-de-uma-turma)
+6. [Fazer chamada](https://github.com/hvoliveira/19COM846/wiki/Casos-de-uso#6-fazer-chamada)
+7. [Fazer rechamada](https://github.com/hvoliveira/19COM846/wiki/Casos-de-uso#7-fazer-rechamada)
+8. [Cadastrar nota](https://github.com/hvoliveira/19COM846/wiki/Casos-de-uso#8-cadastrar-nota)
+9. [Cadastrar-se](https://github.com/hvoliveira/19COM846/wiki/Casos-de-uso#9-cadastrar-se)
 
 
 ## 1. Cadastrar colaborador
