@@ -8,6 +8,16 @@
 7. [Fazer rechamada](https://github.com/hvoliveira/19COM846/wiki/Casos-de-uso#7-fazer-rechamada)
 8. [Cadastrar nota](https://github.com/hvoliveira/19COM846/wiki/Casos-de-uso#8-cadastrar-nota)
 9. [Cadastrar-se](https://github.com/hvoliveira/19COM846/wiki/Casos-de-uso#9-cadastrar-se)
+10. [Consultar presenças]
+()
+11. [Visualizar perfil]
+()
+11. [Editar perfil]
+()
+12. [Editar perfil de aluno]
+()
+13. [Editar perfil de colaborador]
+()
 
 ***
 
@@ -254,4 +264,104 @@
 
 * O cadastro não será permitido enquanto algum dos dados inseridos não seja válido (por formato ou repetição no sistema)
 
-***
+## 10. Consultar presenças
+
+### Ator:
+
+* Aluno
+
+### Pré-condições
+
+* O usuário deve ter feito “log-in” e obtido autorização do sistema
+
+### Fluxo de eventos primário
+
+* O usuário escolhe a opção consultar presenças
+* O sistema mostrará uma lista de todas as aulas ministradas até então, e o status de presença do aluno para cada uma delas
+
+### Fluxo de eventos secundário
+
+* Não há
+
+## 11. Visualizar perfil
+
+### Ator:
+
+* Administrador/Colaborador/Aluno
+
+### Pré-condições
+
+* O usuário deve ter feito “log-in” e obtido autorização do sistema
+
+### Fluxo de eventos primário
+
+* O usuário escolhe a opção perfil
+* O sistema exibe o perfil do usuário logado e um botão de edição
+
+### Fluxo de eventos secundário
+
+* Não há
+
+## 12. Editar perfil
+
+### Ator:
+
+* Administrador/Colaborador/Aluno
+
+### Pré-condições
+
+* O usuário deve ter feito “log-in” e obtido autorização do sistema
+* O usuário deve estar na tela de seu perfil
+
+### Fluxo de eventos primário
+
+* O usuário escolhe a opção editar perfil
+* O usuário insere novos valores para os dados desejados
+* O usuário confirma as alterações
+* O sistema volta à tela de perfil, agora atualizado
+
+### Fluxo de eventos secundário
+
+* As atualizações não serão feitas enquanto algum dos dados inseridos for inválido (por formato ou repetição no sistema)
+
+## 13. Editar perfil de aluno
+
+### Ator:
+
+* Administrador
+
+### Pré-condições
+
+* O usuário deve ter feito “log-in” e obtido autorização do sistema
+
+### Fluxo de eventos primário
+
+* O usuário escolhe o aluno desejado e clica no botão de editar perfil
+* O usuário insere novos valores para os dados desejados
+* O usuário confirma as alterações
+* O sistema volta à tela de perfil do aluno, agora atualizado
+
+### Fluxo de eventos secundário
+
+* As atualizações não serão feitas enquanto algum dos dados inseridos for inválido (por formato ou repetição no sistema)
+
+## 14. Editar perfil de colaborador
+
+### Ator:
+
+* Administrador
+
+### Pré-condições
+
+* O usuário deve ter feito “log-in” e obtido autorização do sistema
+
+### Fluxo de eventos primário
+
+* O usuário escolhe o aluno desejado e clica no botão de editar perfil
+* O usuário insere novos valores para os dados desejados
+* O usuário confirma as alterações
+* O sistema volta à tela de perfil do aluno, agora atualizado
+
+### Fluxo de eventos secundário
+
+* As atualizações não serão feitas enquanto algum dos dados inseridos for inválido (por formato ou repetição no sistema)
